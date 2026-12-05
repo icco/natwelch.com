@@ -6,8 +6,8 @@ title: December Adventure
 
 ## 2026 logs
 
-- [cblgh](https://cblgh.org/posts/2026-december-adventure)
-- [d6](https://phial.org/d6/dec2026/)
-- [neauoire](https://rabbits.srht.site/decadv/#2026)
-- [oppen](https://yorkshire.systems/blog/december_adventure/2026.md)
-- [sporeball](https://sporeball.dev/pages/decadv_00.html)
+1. https://merveilles.town/@icco/117713387903206200
+
+2. https://merveilles.town/@icco/117719285648562318
+
+3. https://merveilles.town/@icco/117730686520740181
