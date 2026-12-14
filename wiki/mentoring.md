@@ -10,5 +10,5 @@ I would like to be your colleague, friend and/or acquaintance. Why? Because, my 
 
 There are a few options to get in touch!
 
-- You can book time to chat on [Calendly](https://calendly.com/icco/chat-with-nat).
+- You can book time to chat at [meet.natwelch.com](https://meet.natwelch.com/book/chat-with-nat).
 - You can email me nat@natwelch.com.
