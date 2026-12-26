@@ -309,9 +309,6 @@ importers:
       eslint-plugin-simple-import-sort:
         specifier: ^14.0.0
         version: 14.0.0(eslint@10.17.0(jiti@2.7.0))
-      postcss:
-        specifier: ^8.5.35
-        version: 8.5.35
       prettier:
         specifier: ^3.10.3
         version: 3.10.3
