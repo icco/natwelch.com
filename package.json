@@ -4,7 +4,7 @@
   "description": "Nat's personal site.",
   "license": "MIT",
   "private": true,
-  "packageManager": "pnpm@12.16.1",
+  "packageManager": "pnpm@12.31.0+sha512.90cdfee8c65ef9820815252693b0ca14d16bb15283fb5729d82b37dc33c46f69a0dc2539c0cca8a7f737a5a1e20a351d630611ce0809504f824daa7e36f4b9d0",
   "engines": {
     "node": ">=26"
   },
@@ -24,7 +24,7 @@
   "homepage": "https://natwelch.com",
   "dependencies": {
     "@date-fns/tz": "^1.5.0",
-    "@icco/react-common": "^2026.11225.1",
+    "@icco/react-common": "^2026.11226.1",
     "@mdx-js/mdx": "^3.1.1",
     "@opentelemetry/api": "~1.10.0",
     "@rowanmanning/feed-parser": "^2.1.5",
@@ -65,7 +65,6 @@
     "eslint-plugin-import": "^2.32.0",
     "eslint-plugin-prettier": "^5.5.7",
     "eslint-plugin-simple-import-sort": "^14.0.0",
-    "postcss": "^8.5.35",
     "prettier": "^3.10.3",
     "prettier-plugin-tailwindcss": "^0.8.1",
     "tailwindcss": "^4.3.5",
