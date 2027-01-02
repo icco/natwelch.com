@@ -61,7 +61,7 @@
     "baseline-browser-mapping": "^2.11.46",
     "eslint": "^10.17.0",
     "eslint-config-next": "^16.5.3",
-    "eslint-config-prettier": "^10.2.0",
+    "eslint-config-prettier": "^10.3.0",
     "eslint-plugin-import": "^2.32.0",
     "eslint-plugin-prettier": "^5.5.7",
     "eslint-plugin-simple-import-sort": "^14.0.0",
